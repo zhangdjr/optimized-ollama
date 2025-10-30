@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+moviepy = "==1.0.3"
+gtts = "==2.4.0"
+requests = "==2.31.0"
+pillow = ">=9.5.0"
+numpy = ">=1.24.0"
+imageio = ">=2.25.0"
+imageio-ffmpeg = ">=0.4.8"
+pydub = ">=0.25.1"
+pathlib2 = ">=2.3.7"
+pytest = ">=7.4.0"
+black = ">=23.0.0"
+flake8 = ">=6.0.0"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
